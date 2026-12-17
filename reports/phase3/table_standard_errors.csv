@@ -1,0 +1,4 @@
+variable,parameter,n,estimate,sample_sd,unit,estimator_variance,standard_error
+MoCA,mu_X,1228,24.39299674,4.42482253,points,0.01594386,0.12626898
+Bilateral entorhinal volume,mu_Y,1227,3083.88182559,723.96482765,mm^3,427.15979761,20.66784453
+Low MoCA,p_B,1228,0.53257329,0.49914113,proportion,0.00020288,0.01424374

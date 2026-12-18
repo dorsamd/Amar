@@ -1,0 +1,5 @@
+code,diagnosis,n,mean,difference_from_normal,relative_difference_pct
+1,Normal cognition,841,3166.348395,0.0,0.0
+2,Impaired-not-MCI,7,3236.571429,70.223034,2.217792
+3,MCI,251,3018.155378,-148.193016,-4.68025
+4,Dementia,128,2662.585938,-503.762457,-15.909887

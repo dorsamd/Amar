@@ -1,0 +1,3 @@
+variable,estimate,standard_error,margin_of_error,ci_width,relative_se_pct,relative_margin_pct,relative_ci_width_pct
+MoCA,24.392997,0.126269,0.247727,0.495454,0.517644,1.015566,2.031132
+Bilateral entorhinal volume,3083.881826,20.667845,40.548261,81.096523,0.670189,1.314845,2.62969

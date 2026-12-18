@@ -1,0 +1,4 @@
+group,n_history,n_no_history,missing_n,mean_history,mean_no_history,median_history,median_no_history,var_history,var_no_history,sd_history,sd_no_history,variance_ratio,skew_history,skew_no_history,mean_difference,comparison
+A,479,738,11,23.866388,24.771816,25.0,26.0,18.916337,19.383954,4.349291,4.402721,1.02472,-1.702215,-1.97196,-0.905427,Hypertension
+D,127,1093,8,23.100787,24.575297,24.2,25.8,21.343412,19.076422,4.619893,4.367656,1.118837,-1.346778,-1.942063,-1.47451,Diabetes
+STROKE_BIN,17,1208,3,24.364706,24.408444,25.0,25.4,19.436176,19.525596,4.408648,4.418778,1.004601,-0.609492,-1.861026,-0.043738,Stroke

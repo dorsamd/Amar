@@ -1,0 +1,4 @@
+variable,parameter,n,estimate,ci_lower,ci_upper,ci_width,confidence_level,method,unit
+MoCA,mu_X,1228,24.392997,24.14527,24.640724,0.495454,0.95,Student t,points
+Bilateral entorhinal volume,mu_Y,1227,3083.881826,3043.333564,3124.430087,81.096523,0.95,Student t,mm^3
+Low MoCA,p_B,1228,0.532573,0.504609,0.560334,0.055725,0.95,Wilson,proportion

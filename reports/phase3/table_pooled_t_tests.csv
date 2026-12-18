@@ -1,0 +1,3 @@
+group,n_history,n_no_history,mean_history,mean_no_history,mean_difference,pooled_variance,pooled_sd,standard_error,df,t_statistic,t_critical,p_value,margin_of_error,ci_lower,ci_upper,ci_width,alpha,reject_h0,method,comparison
+A,479,738,23.86638831,24.77181572,-0.90542741,19.19998569,4.38177883,0.25709865,1215,-3.52171197,1.96191838,0.00044466,0.50440658,-1.40983399,-0.40102083,1.00881315,0.05,True,Pooled two-sample t-test,Hypertension
+D,127,1093,23.1007874,24.57529735,-1.47450995,19.31093838,4.39442128,0.41197386,1218,-3.5791347,1.96191357,0.00035828,0.80825711,-2.28276705,-0.66625284,1.61651422,0.05,True,Pooled two-sample t-test,Diabetes

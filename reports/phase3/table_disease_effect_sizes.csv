@@ -1,0 +1,3 @@
+comparison,mean_difference,ci_lower,ci_upper,p_value,difference_pct_of_scale
+Hypertension,-0.90542741,-1.40983399,-0.40102083,0.00044466,3.01809136
+Diabetes,-1.47450995,-2.28276705,-0.66625284,0.00035828,4.91503315

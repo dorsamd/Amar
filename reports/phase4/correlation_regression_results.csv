@@ -1,0 +1,16 @@
+Statistic,Value
+Sample size,1208.0
+Mean MoCA,24.44288079470199
+Mean entorhinal volume,3086.8062913907283
+MoCA standard deviation,4.390550481820827
+Entorhinal standard deviation,726.0851380738484
+Covariance,759.1173439154601
+Pearson correlation,0.23812357366402154
+Squared correlation,0.05670283633452469
+Regression R-squared,0.056702836334524664
+Slope from correlation,0.0014399049316130366
+Regression slope,0.0014399049316130366
+Correlation t-statistic,8.514355537863532
+Regression t-statistic,8.514355537863528
+Correlation p-value,4.916416955453345e-17
+Regression slope p-value,4.9164169554530396e-17
